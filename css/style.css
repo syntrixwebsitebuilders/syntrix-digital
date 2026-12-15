@@ -1,0 +1,227 @@
+
+/* =================================
+   SYNTRIX - NAKURU FRESH BITES
+   Main stylesheet
+================================= */
+
+/* 1. Global settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #151515;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* 2. Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #101010;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #ff8c42;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #dddddd;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff8c42;
+}
+
+/* 3. Hero section */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(90deg, #151515 20%, rgba(21,21,21,0.5)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: #ff8c42;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.intro {
+    color: #dddddd;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: #ff8c42;
+    color: #151515;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: #ffad70;
+    transform: translateY(-2px);
+}
+
+/* 4. Menu section */
+.menu-section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.menu-section h2,
+.about-section h2,
+.contact-section h2 {
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background: #222222;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.food-image {
+    height: 190px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+    background-position: center;
+    background-size: cover;
+}
+
+.food-one {
+    background-image: url("https://images.unsplash.com/photo-1532550907401-a500c9a57435");
+}
+
+.food-two {
+    background-image: url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd");
+}
+
+.food-three {
+    background-image: url("https://images.unsplash.com/photo-1610970881699-44a5587cabec");
+}
+
+.menu-card h3 {
+    margin-bottom: 8px;
+}
+
+.menu-card p {
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+/* 5. About section */
+.about-section {
+    padding: 80px 10%;
+    background: #202020;
+    text-align: center;
+}
+
+.about-section p:last-child {
+    color: #cccccc;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* 6. Contact section */
+.contact-section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.contact-section p {
+    color: #cccccc;
+    margin-bottom: 12px;
+}
+
+/* 7. Footer */
+footer {
+    background: #101010;
+    padding: 25px;
+    text-align: center;
+    color: #999999;
+    font-size: 13px;
+}
+
+/* 8. Mobile responsiveness */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 7%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-section,
+    .about-section,
+    .contact-section {
+        padding: 60px 7%;
+    }
+}
